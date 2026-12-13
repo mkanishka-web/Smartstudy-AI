@@ -1,0 +1,6 @@
+{
+  "name": "SmartStudy-AI",
+  "description": "AI-powered educational study assistant helping college students prepare for exams from their own PDF notes with exam answers, chapter summaries, quizzes, and TF-IDF note search.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
